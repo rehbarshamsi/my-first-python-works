@@ -1,1 +1,11 @@
-add admin login system
+print("Admin log in")
+username = input("Enter you username")
+if username == "@admin123" :
+	password = input("Enter your password")
+	if password == "678910" :
+		print("Access Granted")
+	else :
+		print("invalid passwordl")
+else :
+	print("invalid username")
+    
