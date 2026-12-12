@@ -1,0 +1,14 @@
+
+print("WELCOME TO GTA 6")
+
+age = int(input("Enter Your Age: "))
+
+if age < 0 or age >= 120:
+    print("Invalid age!")
+
+elif age >= 21:
+    print("Age verified!")
+    print("Welcome to GTA 6!")
+
+else:
+    print("You are not old enough to play this game.")
