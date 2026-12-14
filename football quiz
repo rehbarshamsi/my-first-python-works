@@ -1,0 +1,17 @@
+print("welcome to python football quiz")
+print("difficulty - easy")
+question1 = input("1.how many UCLs does Real Madrid have?") .strip()
+if question1 == "15" :
+	print("correct!")
+else :
+	print("incorrect")
+question2 = input("2.how many world cups does pele have?") .strip()
+if question2 == "3" :
+	print("correct!")
+else :
+	print("incorrect")
+question3 = input("3.who won the 2022 world cup?") .strip()
+if question3 .lower() == "argentina" :
+	print("correct!")
+else :
+	print("incorrect")
