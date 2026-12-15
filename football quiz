@@ -1,17 +1,41 @@
+score = 0
 print("welcome to python football quiz")
 print("difficulty - easy")
 question1 = input("1.how many UCLs does Real Madrid have?") .strip()
 if question1 == "15" :
 	print("correct!")
+	score += 1
 else :
 	print("incorrect")
 question2 = input("2.how many world cups does pele have?") .strip()
 if question2 == "3" :
 	print("correct!")
+	score += 1
 else :
 	print("incorrect")
-question3 = input("3.who won the 2022 world cup?") .strip()
+question3 = input("3.which country won the 2022 world cup?") .strip()
 if question3 .lower() == "argentina" :
 	print("correct!")
+	score += 1
 else :
 	print("incorrect")
+question4 = input("4.Who won the 2018 ballon do'r?") .lower() .strip()
+if question4 == "luka modric" :
+	print("correct!")
+	score += 1
+else :
+	print("incorrect")
+question5 = input("5.Where was the 2014 world cup hosted?") .lower() .strip()
+if question5 == "brazil" :
+	print("correct!")
+	score += 1
+else :
+	print("incorrect")
+print("end of easy difficulty")
+print("your score=" , score , "/5")
+percentage = (score / 5) * 100
+print("Percentage:", percentage, "%")
+if score == 5 :
+	print("GREAT WORK!")
+else :
+	print("better luck next time!")
