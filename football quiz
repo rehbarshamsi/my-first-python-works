@@ -85,5 +85,50 @@ elif midscore >= 5 :
 	print("Nice try!")
 else :
 	print("better luck next time!")
-
-	
+print("difficulty-hard")
+hscore = 0
+print("Each question carrys 3 marks now")
+h1 = input("1.Who won the first edition of the super ballon d'or?") .lower() .strip()
+if h1 == "di stefano" :
+	print("correct!")
+	score += 3
+	hscore += 3
+else : 
+    print("incorrect")
+h2 = input("2.Which player has the record for most goals in a single calender year?") .lower() .strip()
+if h2 == "lionel messi" :
+	print("correct!")
+	score += 3
+	hscore += 3
+else :
+	print("incorrect")
+h3 = input("3.Which country won the first ever world in 1930?") .lower() .strip()
+if h3 == "uruguay" :
+	print("correct!")
+	score += 3
+	hscore += 3
+else :
+	print("incorrect")
+h4 = input("4.Which player scored 5 goals in just 9 minutes while playing for bayern munich?") .strip() .lower()
+if h4 == "robert lewandowski" :
+	print("correct")
+	score += 3
+	hscore += 3
+else :
+	print("incorrect")
+h5 = input("5.Who is known as the magician of football?") .lower() .strip()
+if h5 == "neymar" :
+	print("correct")
+	score += 3
+	hscore += 3
+else :
+	print("incorrect")
+print("end of hard difficulty")
+print("your score for this difficulty" , hscore ,"/15")
+print("your total score so far:" , score ,"/30")
+if hscore == 15 :
+	print("GOOD JOB!")
+elif hscore >= 10 :
+	print("Nice try!")
+else :
+	print("better luck next time!")
